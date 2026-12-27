@@ -1,8 +1,0 @@
-torch>=2.1          # developed against 2.5.1+cu121
-numpy
-pandas
-scipy
-scikit-learn
-networkx            # community detection fallback in twin/topo_ident.py
-matplotlib          # XAI figures (Agg backend, headless-safe)
-seaborn
