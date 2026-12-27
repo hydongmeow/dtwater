@@ -1,0 +1,21 @@
+{
+ "temporal": {
+  "median": 0.0024085743352770805,
+  "scale": 0.5955556769800591
+ },
+ "score": {},
+ "rules": {},
+ "prediction": {},
+ "thresholds": {
+  "median": {
+   "level": 0.001,
+   "start": 0.28424123141054913,
+   "k": 12.700815497663447,
+   "k_suspicious": 8.448665118195487,
+   "window": 21600,
+   "every": 60,
+   "bound": 5.0,
+   "least_rows": 600
+  }
+ }
+}

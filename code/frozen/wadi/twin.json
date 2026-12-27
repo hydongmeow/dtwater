@@ -1,0 +1,1710 @@
+{
+ "features": [
+  "1_AIT_001_PV",
+  "1_AIT_002_PV",
+  "1_AIT_003_PV",
+  "1_AIT_004_PV",
+  "1_AIT_005_PV",
+  "1_FIT_001_PV",
+  "1_LT_001_PV",
+  "1_MV_001_STATUS",
+  "1_MV_002_STATUS",
+  "1_MV_003_STATUS",
+  "1_MV_004_STATUS",
+  "1_P_001_STATUS",
+  "1_P_003_STATUS",
+  "1_P_005_STATUS",
+  "1_P_006_STATUS",
+  "2_DPIT_001_PV",
+  "2_FIC_101_CO",
+  "2_FIC_101_PV",
+  "2_FIC_101_SP",
+  "2_FIC_201_CO",
+  "2_FIC_201_PV",
+  "2_FIC_201_SP",
+  "2_FIC_301_CO",
+  "2_FIC_301_PV",
+  "2_FIC_301_SP",
+  "2_FIC_401_CO",
+  "2_FIC_401_PV",
+  "2_FIC_401_SP",
+  "2_FIC_501_CO",
+  "2_FIC_501_PV",
+  "2_FIC_501_SP",
+  "2_FIC_601_CO",
+  "2_FIC_601_PV",
+  "2_FIC_601_SP",
+  "2_FIT_001_PV",
+  "2_FIT_002_PV",
+  "2_FIT_003_PV",
+  "2_FQ_101_PV",
+  "2_FQ_201_PV",
+  "2_FQ_301_PV",
+  "2_FQ_401_PV",
+  "2_FQ_501_PV",
+  "2_FQ_601_PV",
+  "2_LS_101_AH",
+  "2_LS_101_AL",
+  "2_LS_201_AH",
+  "2_LS_201_AL",
+  "2_LS_301_AH",
+  "2_LS_301_AL",
+  "2_LS_401_AH",
+  "2_LS_401_AL",
+  "2_LS_501_AH",
+  "2_LS_501_AL",
+  "2_LS_601_AH",
+  "2_LS_601_AL",
+  "2_LT_001_PV",
+  "2_LT_002_PV",
+  "2_MCV_007_CO",
+  "2_MCV_101_CO",
+  "2_MCV_201_CO",
+  "2_MCV_301_CO",
+  "2_MCV_401_CO",
+  "2_MCV_501_CO",
+  "2_MCV_601_CO",
+  "2_MV_003_STATUS",
+  "2_MV_006_STATUS",
+  "2_MV_101_STATUS",
+  "2_MV_201_STATUS",
+  "2_MV_301_STATUS",
+  "2_MV_401_STATUS",
+  "2_MV_501_STATUS",
+  "2_MV_601_STATUS",
+  "2_P_003_SPEED",
+  "2_P_003_STATUS",
+  "2_P_004_SPEED",
+  "2_PIC_003_CO",
+  "2_PIC_003_PV",
+  "2_PIC_003_SP",
+  "2_PIT_001_PV",
+  "2_PIT_002_PV",
+  "2_PIT_003_PV",
+  "2A_AIT_001_PV",
+  "2A_AIT_002_PV",
+  "2A_AIT_003_PV",
+  "2A_AIT_004_PV",
+  "2B_AIT_001_PV",
+  "2B_AIT_002_PV",
+  "2B_AIT_003_PV",
+  "2B_AIT_004_PV",
+  "3_AIT_001_PV",
+  "3_AIT_002_PV",
+  "3_AIT_003_PV",
+  "3_AIT_004_PV",
+  "3_AIT_005_PV",
+  "3_FIT_001_PV",
+  "3_LT_001_PV",
+  "LEAK_DIFF_PRESSURE",
+  "TOTAL_CONS_REQUIRED_FLOW"
+ ],
+ "spec": {
+  "plant": "wadi",
+  "tanks": [
+   {
+    "level": "1_LT_001_PV",
+    "inflows": [
+     [
+      "1_FIT_001_PV",
+      "1_MV_001_STATUS"
+     ],
+     [
+      "3_FIT_001_PV",
+      "3_P_001_STATUS"
+     ]
+    ],
+    "outflows": [
+     [
+      "2_FIT_001_PV",
+      "1_P_001_STATUS"
+     ]
+    ],
+    "k_in": 0.005632045735353942,
+    "k_out": 0.0033846868216699435,
+    "LL": 39.47719955444336,
+    "L": 39.726749420166016,
+    "H": 70.26290130615234,
+    "HH": 70.99878284454346,
+    "init": 57.0786018371582,
+    "lo": 34.74896206092834,
+    "hi": 75.72702033805847
+   },
+   {
+    "level": "2_LT_001_PV",
+    "inflows": [
+     [
+      "2_FIT_001_PV",
+      "1_P_001_STATUS"
+     ]
+    ],
+    "outflows": [
+     [
+      "2_FIT_002_PV",
+      "2_P_003_STATUS"
+     ]
+    ],
+    "k_in": 0.0001,
+    "k_out": 0.0001,
+    "LL": 69.68485210009766,
+    "L": 69.68485260009766,
+    "H": 69.65840148925781,
+    "HH": 69.65840198925781,
+    "init": 69.65840148925781,
+    "lo": 68.20613861083984,
+    "hi": 71.85726165771484
+   },
+   {
+    "level": "2_LT_002_PV",
+    "inflows": [
+     [
+      "2_FIT_001_PV",
+      "1_P_001_STATUS"
+     ]
+    ],
+    "outflows": [
+     [
+      "2_FIT_003_PV",
+      "2_P_004_STATUS"
+     ]
+    ],
+    "k_in": 0.012732014257054102,
+    "k_out": 0.010622136290018805,
+    "LL": 73.1224479675293,
+    "L": 73.7593994140625,
+    "H": 75.0333023071289,
+    "HH": 75.67025375366211,
+    "init": 75.0333023071289,
+    "lo": 63.9705810546875,
+    "hi": 84.70681762695312
+   },
+   {
+    "level": "3_LT_001_PV",
+    "inflows": [
+     [
+      "2_FQ_101_PV",
+      "2_MV_101_STATUS"
+     ],
+     [
+      "2_FQ_201_PV",
+      "2_MV_201_STATUS"
+     ],
+     [
+      "2_FQ_301_PV",
+      "2_MV_301_STATUS"
+     ],
+     [
+      "2_FQ_401_PV",
+      "2_MV_401_STATUS"
+     ],
+     [
+      "2_FQ_501_PV",
+      "2_MV_501_STATUS"
+     ],
+     [
+      "2_FQ_601_PV",
+      "2_MV_601_STATUS"
+     ]
+    ],
+    "outflows": [
+     [
+      "3_FIT_001_PV",
+      "3_P_001_STATUS"
+     ]
+    ],
+    "k_in": 0.0001,
+    "k_out": 0.0001,
+    "LL": 64.41349742480469,
+    "L": 64.41349792480469,
+    "H": 64.3718490600586,
+    "HH": 64.37184956005859,
+    "init": 64.3718490600586,
+    "lo": 63.43811950683594,
+    "hi": 69.68868103027344
+   }
+  ],
+  "actuators": [
+   {
+    "tag": "1_MV_001_STATUS",
+    "kind": "valve",
+    "flow": "1_FIT_001_PV",
+    "rated": 1.9126079082489014,
+    "response_time": 15,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.2675704693155952,
+    "mean_run": 2004.9325842696628
+   },
+   {
+    "tag": "1_MV_002_STATUS",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 15,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.0,
+    "mean_run": 666886.0
+   },
+   {
+    "tag": "1_MV_003_STATUS",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 15,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.0,
+    "mean_run": 666886.0
+   },
+   {
+    "tag": "1_MV_004_STATUS",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 15,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.2601389142971962,
+    "mean_run": 1949.247191011236
+   },
+   {
+    "tag": "1_P_001_STATUS",
+    "kind": "pump",
+    "flow": "2_FIT_001_PV",
+    "rated": 0.831129252910614,
+    "response_time": 1.0,
+    "source_tank": "1_LT_001_PV",
+    "standby": false,
+    "duty": 0.26914045279103177,
+    "mean_run": 2016.6966292134832
+   },
+   {
+    "tag": "1_P_002_STATUS",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "1_P_003_STATUS",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.26914045279103177,
+    "mean_run": 2016.6966292134832
+   },
+   {
+    "tag": "1_P_004_STATUS",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "1_P_005_STATUS",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.2244416586942896,
+    "mean_run": 296.390099009901
+   },
+   {
+    "tag": "1_P_006_STATUS",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.0,
+    "mean_run": 666886.0
+   },
+   {
+    "tag": "2_P_003_STATUS",
+    "kind": "pump",
+    "flow": "2_FIT_002_PV",
+    "rated": 0.012513463385403156,
+    "response_time": 1.0,
+    "source_tank": "2_LT_001_PV",
+    "standby": false,
+    "duty": 0.15140368818658662,
+    "mean_run": 216.6716738197425
+   },
+   {
+    "tag": "2_P_004_STATUS",
+    "kind": "pump",
+    "flow": "2_FIT_003_PV",
+    "rated": 1.3613062231677129,
+    "response_time": 1.0,
+    "source_tank": "2_LT_002_PV",
+    "standby": false,
+    "duty": 0.14617640796178058,
+    "mean_run": 215.19426048565123
+   },
+   {
+    "tag": "2_MV_001_STATUS",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 15,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "2_MV_002_STATUS",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 15,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "2_MV_003_STATUS",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 15,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.2244086695477188,
+    "mean_run": 295.7608695652174
+   },
+   {
+    "tag": "3_P_001_STATUS",
+    "kind": "pump",
+    "flow": "3_FIT_001_PV",
+    "rated": 0.64755959615107,
+    "response_time": 1.0,
+    "source_tank": "3_LT_001_PV",
+    "standby": false,
+    "duty": 0.7904529409824168,
+    "mean_run": 8236.59375
+   },
+   {
+    "tag": "3_P_002_STATUS",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "3_P_003_STATUS",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "3_P_004_STATUS",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "2_MV_101_STATUS",
+    "kind": "valve",
+    "flow": "2_FQ_101_PV",
+    "rated": 0.037387046962976456,
+    "response_time": 6,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.4704972064190881,
+    "mean_run": 8045.333333333333
+   },
+   {
+    "tag": "2_MV_201_STATUS",
+    "kind": "valve",
+    "flow": "2_FQ_201_PV",
+    "rated": 0.043628085404634476,
+    "response_time": 6,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.5217398475901428,
+    "mean_run": 10233.558823529413
+   },
+   {
+    "tag": "2_MV_301_STATUS",
+    "kind": "valve",
+    "flow": "2_FQ_301_PV",
+    "rated": 0.04171636328101158,
+    "response_time": 6,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.5486200040186778,
+    "mean_run": 11086.878787878788
+   },
+   {
+    "tag": "2_MV_401_STATUS",
+    "kind": "valve",
+    "flow": "2_FQ_401_PV",
+    "rated": 0.035088952630758286,
+    "response_time": 6,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.4407065075590131,
+    "mean_run": 893.3161094224924
+   },
+   {
+    "tag": "2_MV_501_STATUS",
+    "kind": "valve",
+    "flow": "2_FQ_501_PV",
+    "rated": 0.03544556722044945,
+    "response_time": 6,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.49747183176734855,
+    "mean_run": 1271.0996168582376
+   },
+   {
+    "tag": "2_MV_601_STATUS",
+    "kind": "valve",
+    "flow": "2_FQ_601_PV",
+    "rated": 0.03299889340996742,
+    "response_time": 6,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.5041701280278789,
+    "mean_run": 9888.941176470587
+   }
+  ],
+  "rules": [
+   {
+    "actuator": "1_MV_001_STATUS",
+    "on_cond": [
+     [
+      "1_LT_001_PV",
+      "below",
+      "L"
+     ]
+    ],
+    "off_cond": [
+     [
+      "1_LT_001_PV",
+      "above",
+      "H"
+     ]
+    ]
+   },
+   {
+    "actuator": "1_P_001_STATUS",
+    "on_cond": [
+     [
+      "1_LT_001_PV",
+      "above",
+      "LL"
+     ],
+     [
+      "2_LT_001_PV",
+      "below",
+      "H"
+     ]
+    ],
+    "off_cond": [
+     [
+      "2_LT_001_PV",
+      "above",
+      "HH"
+     ],
+     [
+      "1_LT_001_PV",
+      "below",
+      "LL"
+     ]
+    ]
+   },
+   {
+    "actuator": "3_P_001_STATUS",
+    "on_cond": [
+     [
+      "3_LT_001_PV",
+      "above",
+      "H"
+     ]
+    ],
+    "off_cond": [
+     [
+      "3_LT_001_PV",
+      "below",
+      "L"
+     ]
+    ]
+   }
+  ],
+  "cycles": [
+   {
+    "name": "consumer_101",
+    "period": 2400,
+    "duration": 1129.1932954058113,
+    "on": [
+     "2_MV_101_STATUS"
+    ],
+    "off": [],
+    "phase": 0
+   },
+   {
+    "name": "consumer_201",
+    "period": 2400,
+    "duration": 1252.1756342163428,
+    "on": [
+     "2_MV_201_STATUS"
+    ],
+    "off": [],
+    "phase": 400
+   },
+   {
+    "name": "consumer_301",
+    "period": 2400,
+    "duration": 1316.6880096448267,
+    "on": [
+     "2_MV_301_STATUS"
+    ],
+    "off": [],
+    "phase": 800
+   },
+   {
+    "name": "consumer_401",
+    "period": 2400,
+    "duration": 1057.6956181416315,
+    "on": [
+     "2_MV_401_STATUS"
+    ],
+    "off": [],
+    "phase": 1200
+   },
+   {
+    "name": "consumer_501",
+    "period": 2400,
+    "duration": 1193.9323962416365,
+    "on": [
+     "2_MV_501_STATUS"
+    ],
+    "off": [],
+    "phase": 1600
+   },
+   {
+    "name": "consumer_601",
+    "period": 2400,
+    "duration": 1210.0083072669092,
+    "on": [
+     "2_MV_601_STATUS"
+    ],
+    "off": [],
+    "phase": 2000
+   }
+  ],
+  "follows": [
+   {
+    "actuator": "1_MV_002_STATUS",
+    "leader": "1_P_001_STATUS"
+   },
+   {
+    "actuator": "1_P_003_STATUS",
+    "leader": "1_P_001_STATUS"
+   },
+   {
+    "actuator": "1_P_005_STATUS",
+    "leader": "1_P_001_STATUS"
+   },
+   {
+    "actuator": "1_P_006_STATUS",
+    "leader": "1_P_001_STATUS"
+   },
+   {
+    "actuator": "2_MV_001_STATUS",
+    "leader": "1_P_001_STATUS"
+   },
+   {
+    "actuator": "2_MV_002_STATUS",
+    "leader": "1_P_001_STATUS"
+   },
+   {
+    "actuator": "2_MV_003_STATUS",
+    "leader": "2_P_003_STATUS"
+   },
+   {
+    "actuator": "1_MV_003_STATUS",
+    "leader": "3_P_001_STATUS"
+   },
+   {
+    "actuator": "1_MV_004_STATUS",
+    "leader": "3_P_001_STATUS"
+   }
+  ],
+  "derived": [],
+  "off_value": 1.0,
+  "on_value": 2.0,
+  "extra_tags": [
+   "1_AIT_001_PV",
+   "1_AIT_002_PV",
+   "1_AIT_003_PV",
+   "1_AIT_004_PV",
+   "1_AIT_005_PV",
+   "2_DPIT_001_PV",
+   "2_PIT_001_PV",
+   "2_PIT_002_PV",
+   "2_PIT_003_PV",
+   "2_PIC_003_PV",
+   "2_FIC_501_PV",
+   "2A_AIT_001_PV",
+   "2A_AIT_002_PV",
+   "2B_AIT_001_PV",
+   "2B_AIT_002_PV",
+   "3_AIT_001_PV",
+   "3_AIT_002_PV",
+   "3_AIT_003_PV",
+   "3_AIT_004_PV",
+   "3_AIT_005_PV",
+   "PLANT_START_STOP_LOG"
+  ]
+ },
+ "channels": {
+  "1_AIT_001_PV": {
+   "mean_off": 168.74904152529749,
+   "mean_on": 170.75599348822792,
+   "std": 12.355933650552178,
+   "ar": 0.995,
+   "driver": "1_MV_001_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 152.20700073242188,
+   "hi": 211.6580047607422
+  },
+  "1_AIT_002_PV": {
+   "mean_off": 0.6110338997551258,
+   "mean_on": 0.6516333965500699,
+   "std": 0.05337211850745773,
+   "ar": 0.9771257787968918,
+   "driver": "1_MV_001_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.48149099946022034,
+   "hi": 1.0514299869537354
+  },
+  "1_AIT_003_PV": {
+   "mean_off": 11.675154138519332,
+   "mean_on": 11.689553762922726,
+   "std": 0.16948877943318527,
+   "ar": 0.9501881329163503,
+   "driver": "1_MV_001_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 11.404899597167969,
+   "hi": 11.950900077819824
+  },
+  "1_AIT_004_PV": {
+   "mean_off": 503.1570109460673,
+   "mean_on": 483.1663502383348,
+   "std": 12.685624292161105,
+   "ar": 0.9846645028643267,
+   "driver": "1_MV_001_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 446.5920104980469,
+   "hi": 526.197998046875
+  },
+  "1_AIT_005_PV": {
+   "mean_off": 0.3260540751561377,
+   "mean_on": 0.26526638569274824,
+   "std": 0.04242437229052823,
+   "ar": 0.995,
+   "driver": "1_MV_001_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.20864300429821014,
+   "hi": 0.42143499851226807
+  },
+  "2_DPIT_001_PV": {
+   "mean_off": 2551.837345638735,
+   "mean_on": 2338.6363458362816,
+   "std": 47.050470264671866,
+   "ar": 0.9432123114657582,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 626.6669921875,
+   "hi": 2624.659912109375
+  },
+  "2_FIC_101_CO": {
+   "mean_off": 65.93209743574073,
+   "mean_on": 50.676982022622006,
+   "std": 36.626670483621254,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 9.185231857299804,
+   "hi": 100.0
+  },
+  "2_FIC_101_PV": {
+   "mean_off": 0.09207993280851344,
+   "mean_on": 0.2438887468559185,
+   "std": 0.05555784724069929,
+   "ar": 0.9827195610953294,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.017248600721359253,
+   "hi": 1.802489995956421
+  },
+  "2_FIC_101_SP": {
+   "mean_off": 0.20337878176513322,
+   "mean_on": 0.3094001133240429,
+   "std": 0.07412999658150768,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.09000000357627869,
+   "hi": 0.5099999904632568
+  },
+  "2_FIC_201_CO": {
+   "mean_off": 70.38923519259299,
+   "mean_on": 31.713438881548782,
+   "std": 34.84730003746835,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 10.0556001663208,
+   "hi": 100.0
+  },
+  "2_FIC_201_PV": {
+   "mean_off": 0.07818998618179368,
+   "mean_on": 0.2685471654169185,
+   "std": 0.05188477114675736,
+   "ar": 0.9836822939748898,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.017248600721359253,
+   "hi": 1.2884399890899658
+  },
+  "2_FIC_201_SP": {
+   "mean_off": 0.19157213817588337,
+   "mean_on": 0.28844992022835825,
+   "std": 0.05930398862822151,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.07999999821186066,
+   "hi": 0.5099999904632568
+  },
+  "2_FIC_301_CO": {
+   "mean_off": 69.92371123295483,
+   "mean_on": 40.431077102564075,
+   "std": 22.165317930077148,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 6.805300264358521,
+   "hi": 100.0
+  },
+  "2_FIC_301_PV": {
+   "mean_off": 0.07678849813824937,
+   "mean_on": 0.25480769484613747,
+   "std": 0.05034138625724411,
+   "ar": 0.9826255888199088,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.017248600721359253,
+   "hi": 1.4697999954223633
+  },
+  "2_FIC_301_SP": {
+   "mean_off": 0.18803135406689614,
+   "mean_on": 0.3024211362514765,
+   "std": 0.07412999658150768,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.09000000357627869,
+   "hi": 0.5199999809265137
+  },
+  "2_FIC_401_CO": {
+   "mean_off": 61.97384167047825,
+   "mean_on": 44.55209661338837,
+   "std": 37.540489039986575,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 7.795021948814392,
+   "hi": 100.0
+  },
+  "2_FIC_401_PV": {
+   "mean_off": 0.09565405734980068,
+   "mean_on": 0.23799542378178223,
+   "std": 0.06336424615768885,
+   "ar": 0.9821013565101102,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.017248600721359253,
+   "hi": 1.6399799585342407
+  },
+  "2_FIC_401_SP": {
+   "mean_off": 0.1943468381050029,
+   "mean_on": 0.3036603292571123,
+   "std": 0.0593039996744523,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.07999999821186066,
+   "hi": 0.5099999904632568
+  },
+  "2_FIC_501_CO": {
+   "mean_off": 66.56621222452074,
+   "mean_on": 26.51153173582572,
+   "std": 33.3995714777456,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 6.052680015563965,
+   "hi": 100.0
+  },
+  "2_FIC_501_PV": {
+   "mean_off": 0.07391829040265634,
+   "mean_on": 0.29765291446204023,
+   "std": 0.047252539786828515,
+   "ar": 0.9846248106150359,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.017248600721359253,
+   "hi": 1.435230016708374
+  },
+  "2_FIC_501_SP": {
+   "mean_off": 0.19079292550064691,
+   "mean_on": 0.3011292558142042,
+   "std": 0.05930398862822151,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.09000000357627869,
+   "hi": 0.5299999713897705
+  },
+  "2_FIC_601_CO": {
+   "mean_off": 66.07697976387689,
+   "mean_on": 39.55558806727391,
+   "std": 37.693849031860466,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 6.305669784545898,
+   "hi": 100.0
+  },
+  "2_FIC_601_PV": {
+   "mean_off": 0.0730788060239847,
+   "mean_on": 0.26054708601927906,
+   "std": 0.0489513037202338,
+   "ar": 0.9840473761008489,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.017248600721359253,
+   "hi": 1.4959299564361572
+  },
+  "2_FIC_601_SP": {
+   "mean_off": 0.18985163867845922,
+   "mean_on": 0.30318463962889247,
+   "std": 0.04447799172116613,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.07999999821186066,
+   "hi": 0.5099999904632568
+  },
+  "2_LS_101_AH": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.999941412763605,
+     5.858723639499214e-05
+    ],
+    [
+     0.032231404958677684,
+     0.9677685950413223
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_101_AL": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.9999427972735374,
+     5.720272646258339e-05
+    ],
+    [
+     0.014728682170542635,
+     0.9852713178294573
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_201_AH": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.9999489525513965,
+     5.104744860347693e-05
+    ],
+    [
+     0.04062126642771804,
+     0.959378733572282
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_201_AL": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.9999503720591686,
+     4.9627940831463515e-05
+    ],
+    [
+     0.017045454545454544,
+     0.9829545454545454
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_301_AH": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.9999503021029741,
+     4.969789702595736e-05
+    ],
+    [
+     0.01149025069637883,
+     0.9885097493036211
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_301_AL": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.9999533806544755,
+     4.661934552454283e-05
+    ],
+    [
+     0.016112266112266113,
+     0.9838877338877339
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_401_AH": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.9999414227072623,
+     5.857729273776748e-05
+    ],
+    [
+     0.03646308113035551,
+     0.9635369188696444
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_401_AL": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.9999413142007596,
+     5.868579924039509e-05
+    ],
+    [
+     0.01675257731958763,
+     0.9832474226804123
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_501_AH": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.9999473821096166,
+     5.261789038340402e-05
+    ],
+    [
+     0.020455873758036237,
+     0.9795441262419637
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_501_AL": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.999950368028588,
+     4.963197141198447e-05
+    ],
+    [
+     0.016582914572864323,
+     0.9834170854271357
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_601_AH": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.9999364014100716,
+     6.359858992840616e-05
+    ],
+    [
+     0.006469500924214418,
+     0.9935304990757856
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_LS_601_AL": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_MV_101_STATUS",
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0
+   ],
+   "trans": [
+    [
+     0.999950365117206,
+     4.963488279399268e-05
+    ],
+    [
+     0.016264169541646133,
+     0.9837358304583539
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_MCV_007_CO": {
+   "mean_off": 0.0,
+   "mean_on": 0.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_P_003_STATUS",
+   "discrete": true,
+   "values": [
+    0.0
+   ],
+   "trans": [
+    [
+     1.0
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_MCV_101_CO": {
+   "mean_off": 12.172217913256604,
+   "mean_on": 12.197893804486368,
+   "std": 0.03806707733724727,
+   "ar": 0.995,
+   "driver": "2_MV_101_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 100.0
+  },
+  "2_MCV_201_CO": {
+   "mean_off": 15.097408446270732,
+   "mean_on": 7.594116785657822,
+   "std": 11.1243802170247,
+   "ar": 0.995,
+   "driver": "2_MV_101_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 100.0
+  },
+  "2_MCV_301_CO": {
+   "mean_off": 25.544088786990024,
+   "mean_on": 5.517749033716531,
+   "std": 3.4307963074540124,
+   "ar": 0.995,
+   "driver": "2_MV_101_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 100.0
+  },
+  "2_MCV_401_CO": {
+   "mean_off": 12.360366018725665,
+   "mean_on": 9.824624448059524,
+   "std": 3.7594904536696214,
+   "ar": 0.995,
+   "driver": "2_MV_101_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 100.0
+  },
+  "2_MCV_501_CO": {
+   "mean_off": 18.52951121598308,
+   "mean_on": 6.624230987435227,
+   "std": 15.539119302118218,
+   "ar": 0.995,
+   "driver": "2_MV_101_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 100.0
+  },
+  "2_MCV_601_CO": {
+   "mean_off": 32.65117914992557,
+   "mean_on": 0.0,
+   "std": 3.009706126206095,
+   "ar": 0.995,
+   "driver": "2_MV_101_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 100.0
+  },
+  "2_MV_006_STATUS": {
+   "mean_off": 1.0,
+   "mean_on": 1.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": null,
+   "discrete": true,
+   "values": [
+    0.0,
+    1.0,
+    2.0
+   ],
+   "trans": [
+    [
+     0.856968773800457,
+     0.0718964204112719,
+     0.07113480578827114
+    ],
+    [
+     0.0008438079335823044,
+     0.9991561920664177,
+     0.0
+    ],
+    [
+     0.004635958395245171,
+     0.0,
+     0.9953640416047548
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_P_003_SPEED": {
+   "mean_off": -0.010108474721616391,
+   "mean_on": 21.787879510681602,
+   "std": 0.0022722341473603845,
+   "ar": 0.8980986633002966,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": -0.017591599375009537,
+   "hi": 39.112300872802734
+  },
+  "2_P_004_SPEED": {
+   "mean_off": 0.03303016528258768,
+   "mean_on": -0.002144840994731482,
+   "std": 0.004200274427272432,
+   "ar": 0.9091696093389665,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": -0.022527185408398508,
+   "hi": 0.03863869979977608
+  },
+  "2_PIC_003_CO": {
+   "mean_off": 49.33209352662188,
+   "mean_on": 26.61824614621343,
+   "std": 4.7569283966090685,
+   "ar": 0.9852032360386725,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 50.0
+  },
+  "2_PIC_003_PV": {
+   "mean_off": 0.05719809548328253,
+   "mean_on": 1.0899552388870508,
+   "std": 0.006838493274656892,
+   "ar": 0.9650882477512761,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.012396300211548805,
+   "hi": 2.132050037384033
+  },
+  "2_PIC_003_SP": {
+   "mean_off": 1.0,
+   "mean_on": 1.0,
+   "std": 0.0,
+   "ar": 0.95,
+   "driver": "2_P_003_STATUS",
+   "discrete": true,
+   "values": [
+    1.0
+   ],
+   "trans": [
+    [
+     1.0
+    ]
+   ],
+   "lo": null,
+   "hi": null
+  },
+  "2_PIT_001_PV": {
+   "mean_off": 153.1220611982965,
+   "mean_on": 150.6734118728389,
+   "std": 1.6298495142878622,
+   "ar": 0.980648707867445,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 137.86199951171875,
+   "hi": 155.80299377441406
+  },
+  "2_PIT_002_PV": {
+   "mean_off": 91.45612203628602,
+   "mean_on": 79.50620949849842,
+   "std": 3.003896096275879,
+   "ar": 0.9489281907643916,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 96.3738021850586
+  },
+  "2_PIT_003_PV": {
+   "mean_off": 0.056943511355474256,
+   "mean_on": 1.0909015546769238,
+   "std": 0.006842939382551074,
+   "ar": 0.9670516062313896,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.012416900135576725,
+   "hi": 2.1088038873672286
+  },
+  "2A_AIT_001_PV": {
+   "mean_off": 0.1729240983862727,
+   "mean_on": 0.1729240983862727,
+   "std": 0.013030576692653655,
+   "ar": 0.995,
+   "driver": null,
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.15625,
+   "hi": 0.20800800621509552
+  },
+  "2A_AIT_002_PV": {
+   "mean_off": 0.0016924669504220751,
+   "mean_on": 0.0016924669504220751,
+   "std": 0.054195744187344796,
+   "ar": 0.9301600033612618,
+   "driver": null,
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 9.248569864543793e-44,
+   "hi": 0.5195710062980652
+  },
+  "2A_AIT_003_PV": {
+   "mean_off": 8.56169946204356,
+   "mean_on": 8.56169946204356,
+   "std": 0.09053521366991348,
+   "ar": 0.995,
+   "driver": null,
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 8.3125,
+   "hi": 8.75
+  },
+  "2A_AIT_004_PV": {
+   "mean_off": 487.36408356056376,
+   "mean_on": 487.36408356056376,
+   "std": 5.092727381371094,
+   "ar": 0.995,
+   "driver": null,
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 474.5369873046875,
+   "hi": 501.90899658203125
+  },
+  "2B_AIT_001_PV": {
+   "mean_off": 0.1903002237124462,
+   "mean_on": 0.18630079673905997,
+   "std": 0.015926103077960968,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.16308599710464478,
+   "hi": 0.23242199420928955
+  },
+  "2B_AIT_002_PV": {
+   "mean_off": 9.094944492764464,
+   "mean_on": 9.093265671120777,
+   "std": 0.10222482533319091,
+   "ar": 0.9670586803846792,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 8.655509948730469,
+   "hi": 9.92549991607666
+  },
+  "2B_AIT_003_PV": {
+   "mean_off": 8.523301076408508,
+   "mean_on": 8.508572077682446,
+   "std": 0.092662501,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 7.889090061187744,
+   "hi": 8.766189575195312
+  },
+  "2B_AIT_004_PV": {
+   "mean_off": 491.62206046396074,
+   "mean_on": 492.80328361100857,
+   "std": 5.154984998558594,
+   "ar": 0.995,
+   "driver": "2_P_003_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 461.3900146484375,
+   "hi": 507.68798828125
+  },
+  "3_AIT_001_PV": {
+   "mean_off": 0.0016291381287791508,
+   "mean_on": 0.0016291381287791508,
+   "std": 0.015846248378949726,
+   "ar": 0.995,
+   "driver": "3_P_001_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 0.15590299665927887
+  },
+  "3_AIT_002_PV": {
+   "mean_off": 6840.936634080838,
+   "mean_on": 6840.936634080838,
+   "std": 3009.5001054509194,
+   "ar": 0.995,
+   "driver": "3_P_001_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 8279.580078125
+  },
+  "3_AIT_003_PV": {
+   "mean_off": 7.782237670642336,
+   "mean_on": 7.782237670642336,
+   "std": 6.173694559763503,
+   "ar": 0.8447859046680573,
+   "driver": "3_P_001_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 36.146400451660156
+  },
+  "3_AIT_004_PV": {
+   "mean_off": 679.5117270787538,
+   "mean_on": 679.5117270787538,
+   "std": 351.38660643410543,
+   "ar": 0.8292257645304382,
+   "driver": "3_P_001_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": -1039.43994140625,
+   "hi": 1899.8699951171875
+  },
+  "3_AIT_005_PV": {
+   "mean_off": 0.6614782150204587,
+   "mean_on": 0.6614782150204587,
+   "std": 0.15280719516141508,
+   "ar": 0.995,
+   "driver": "3_P_001_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.09768430143594742,
+   "hi": 0.9684969782829285
+  },
+  "LEAK_DIFF_PRESSURE": {
+   "mean_off": 64.35505770978526,
+   "mean_on": 61.68986938358438,
+   "std": 1.4354543344960937,
+   "ar": 0.9564147624043365,
+   "driver": "2_MV_101_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 58.81159973144531,
+   "hi": 138.45799255371094
+  },
+  "TOTAL_CONS_REQUIRED_FLOW": {
+   "mean_off": 0.7206369546202291,
+   "mean_on": 0.3295505908318695,
+   "std": 0.34099798509342766,
+   "ar": 0.995,
+   "driver": "2_MV_101_STATUS",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 2.1600000858306885
+  }
+ },
+ "noise": {
+  "1_FIT_001_PV": 0.010505337091729686,
+  "1_LT_001_PV": 0.09366047585512191,
+  "2_FIC_101_CO": 0.01,
+  "2_FIC_101_PV": 0.01,
+  "2_FIC_101_SP": 0.01,
+  "2_FIC_201_CO": 0.01,
+  "2_FIC_201_PV": 0.01,
+  "2_FIC_201_SP": 0.01,
+  "2_FIC_301_CO": 0.01,
+  "2_FIC_301_PV": 0.01,
+  "2_FIC_301_SP": 0.01,
+  "2_FIC_401_CO": 0.01,
+  "2_FIC_401_PV": 0.01,
+  "2_FIC_401_SP": 0.01,
+  "2_FIC_501_CO": 0.01,
+  "2_FIC_501_PV": 0.01,
+  "2_FIC_501_SP": 0.01,
+  "2_FIC_601_CO": 0.01,
+  "2_FIC_601_PV": 0.01,
+  "2_FIC_601_SP": 0.01,
+  "2_FIT_001_PV": 0.024694333768002813,
+  "2_FIT_002_PV": 0.004207792524268856,
+  "2_FIT_003_PV": 0.02822549683501073,
+  "2_FQ_101_PV": 0.008969875375461686,
+  "2_FQ_201_PV": 0.00614088407300133,
+  "2_FQ_301_PV": 0.007102310980907017,
+  "2_FQ_401_PV": 0.008731917561491718,
+  "2_FQ_501_PV": 0.006614594893928539,
+  "2_FQ_601_PV": 0.007122340612117311,
+  "2_LT_001_PV": 0.004863739074167583,
+  "2_LT_002_PV": 0.03836474047367422,
+  "3_FIT_001_PV": 0.0021664054714682747,
+  "3_LT_001_PV": 0.009450630646990787
+ }
+}

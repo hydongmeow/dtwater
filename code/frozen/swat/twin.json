@@ -1,0 +1,821 @@
+{
+ "features": [
+  "FIT101",
+  "LIT101",
+  "MV101",
+  "P101",
+  "P102",
+  "AIT201",
+  "AIT202",
+  "AIT203",
+  "FIT201",
+  "MV201",
+  "P201",
+  "P203",
+  "P204",
+  "P205",
+  "P206",
+  "DPIT301",
+  "FIT301",
+  "LIT301",
+  "MV301",
+  "MV302",
+  "MV303",
+  "MV304",
+  "P301",
+  "P302",
+  "AIT401",
+  "AIT402",
+  "FIT401",
+  "LIT401",
+  "P402",
+  "P403",
+  "UV401",
+  "AIT501",
+  "AIT502",
+  "AIT503",
+  "AIT504",
+  "FIT501",
+  "FIT502",
+  "FIT503",
+  "FIT504",
+  "P501",
+  "PIT501",
+  "PIT502",
+  "PIT503",
+  "FIT601",
+  "P602"
+ ],
+ "spec": {
+  "plant": "swat",
+  "tanks": [
+   {
+    "level": "LIT101",
+    "inflows": [
+     [
+      "FIT101",
+      "MV101"
+     ]
+    ],
+    "outflows": [
+     [
+      "FIT201",
+      "P101"
+     ]
+    ],
+    "k_in": 0.18737246726044596,
+    "k_out": 0.18933724542100122,
+    "LL": 342.00933837890625,
+    "L": 494.93804931640625,
+    "H": 800.7954711914062,
+    "HH": 815.6723022460938,
+    "init": 524.9271240234375,
+    "lo": 51.036415100097656,
+    "hi": 886.7217468261719
+   },
+   {
+    "level": "LIT301",
+    "inflows": [
+     [
+      "FIT201",
+      "P101"
+     ]
+    ],
+    "outflows": [
+     [
+      "FIT301",
+      "P302"
+     ]
+    ],
+    "k_in": 0.185738467565416,
+    "k_out": 0.1842599972357515,
+    "LL": 693.812744140625,
+    "L": 795.9498291015625,
+    "H": 1000.2239990234375,
+    "HH": 1013.7219848632812,
+    "init": 919.0352172851562,
+    "lo": 44.62794647216796,
+    "hi": 1102.9145492553712
+   },
+   {
+    "level": "LIT401",
+    "inflows": [
+     [
+      "FIT301",
+      "P302"
+     ]
+    ],
+    "outflows": [
+     [
+      "FIT401",
+      "P401"
+     ]
+    ],
+    "k_in": 0.1729872164063444,
+    "k_out": 0.1841691671694242,
+    "LL": 796.5938262939453,
+    "L": 842.7839050292969,
+    "H": 935.1640625,
+    "HH": 981.3541412353516,
+    "init": 892.3480834960938,
+    "lo": 43.03506317138671,
+    "hi": 1091.2895370483398
+   }
+  ],
+  "actuators": [
+   {
+    "tag": "MV101",
+    "kind": "valve",
+    "flow": "FIT101",
+    "rated": 2.542384386062622,
+    "response_time": 10,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.7253666072489602,
+    "mean_run": 2992.1372549019607
+   },
+   {
+    "tag": "P101",
+    "kind": "pump",
+    "flow": "FIT201",
+    "rated": 2.443934202194214,
+    "response_time": 1.0,
+    "source_tank": "LIT101",
+    "standby": false,
+    "duty": 0.7480974450386215,
+    "mean_run": 2997.733333333333
+   },
+   {
+    "tag": "P102",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 420750.0
+   },
+   {
+    "tag": "MV201",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 8,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.7491622103386809,
+    "mean_run": 3002.0
+   },
+   {
+    "tag": "P201",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 420750.0
+   },
+   {
+    "tag": "P202",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "P203",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.7461913250148544,
+    "mean_run": 2990.095238095238
+   },
+   {
+    "tag": "P204",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 420750.0
+   },
+   {
+    "tag": "P205",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.6453832442067736,
+    "mean_run": 2138.149606299213
+   },
+   {
+    "tag": "P206",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 420750.0
+   },
+   {
+    "tag": "P302",
+    "kind": "pump",
+    "flow": "FIT301",
+    "rated": 2.204477548599243,
+    "response_time": 1.0,
+    "source_tank": "LIT301",
+    "standby": false,
+    "duty": 0.8213832442067737,
+    "mean_run": 1677.6553398058252
+   },
+   {
+    "tag": "P301",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.004228163992869875,
+    "mean_run": 444.75
+   },
+   {
+    "tag": "MV301",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 8,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.008922162804515747,
+    "mean_run": 34.440366972477065
+   },
+   {
+    "tag": "MV302",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 8,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.8073511586452763,
+    "mean_run": 1665.1617647058824
+   },
+   {
+    "tag": "MV303",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 8,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.024743909685086156,
+    "mean_run": 95.5137614678899
+   },
+   {
+    "tag": "MV304",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 8,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.03189780154486037,
+    "mean_run": 65.78921568627452
+   },
+   {
+    "tag": "P401",
+    "kind": "pump",
+    "flow": "FIT401",
+    "rated": 1.706874629220033,
+    "response_time": 1.0,
+    "source_tank": "LIT401",
+    "standby": false,
+    "duty": 0.9965109922756982,
+    "mean_run": 419282.0
+   },
+   {
+    "tag": "P403",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 420750.0
+   },
+   {
+    "tag": "P402",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.9965300059417707,
+    "mean_run": 419290.0
+   },
+   {
+    "tag": "P404",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "UV401",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.9965228758169935,
+    "mean_run": 419287.0
+   },
+   {
+    "tag": "P501",
+    "kind": "pump",
+    "flow": "FIT501",
+    "rated": 1.7168188095092773,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.9963446226975639,
+    "mean_run": 419212.0
+   },
+   {
+    "tag": "P502",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "MV501",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 8,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "MV502",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 8,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "MV503",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 8,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "MV504",
+    "kind": "valve",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 8,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "P601",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 0.0
+   },
+   {
+    "tag": "P602",
+    "kind": "pump",
+    "flow": "FIT601",
+    "rated": 1.3440650701522827,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": false,
+    "duty": 0.00795959595959596,
+    "mean_run": 30.724770642201836
+   },
+   {
+    "tag": "P603",
+    "kind": "pump",
+    "flow": null,
+    "rated": 2.0,
+    "response_time": 1.0,
+    "source_tank": null,
+    "standby": true,
+    "duty": 0.0,
+    "mean_run": 0.0
+   }
+  ],
+  "rules": [
+   {
+    "actuator": "MV101",
+    "on_cond": [
+     [
+      "LIT101",
+      "below",
+      "L"
+     ]
+    ],
+    "off_cond": [
+     [
+      "LIT101",
+      "above",
+      "H"
+     ]
+    ]
+   },
+   {
+    "actuator": "P101",
+    "on_cond": [
+     [
+      "LIT101",
+      "above",
+      "LL"
+     ],
+     [
+      "LIT301",
+      "below",
+      "H"
+     ]
+    ],
+    "off_cond": [
+     [
+      "LIT301",
+      "above",
+      "HH"
+     ],
+     [
+      "LIT101",
+      "below",
+      "LL"
+     ]
+    ]
+   },
+   {
+    "actuator": "P302",
+    "on_cond": [
+     [
+      "LIT301",
+      "above",
+      "L"
+     ],
+     [
+      "LIT401",
+      "below",
+      "H"
+     ]
+    ],
+    "off_cond": [
+     [
+      "LIT401",
+      "above",
+      "HH"
+     ],
+     [
+      "LIT301",
+      "below",
+      "LL"
+     ]
+    ]
+   },
+   {
+    "actuator": "P401",
+    "on_cond": [
+     [
+      "LIT401",
+      "above",
+      "L"
+     ]
+    ],
+    "off_cond": [
+     [
+      "LIT401",
+      "below",
+      "LL"
+     ]
+    ]
+   }
+  ],
+  "cycles": [
+   {
+    "name": "uf_backwash",
+    "period": 1800,
+    "duration": 14.327272727272728,
+    "on": [
+     "P602",
+     "MV301",
+     "MV303"
+    ],
+    "off": [
+     "P302",
+     "MV302"
+    ],
+    "phase": 600
+   }
+  ],
+  "follows": [
+   {
+    "actuator": "MV201",
+    "leader": "P101"
+   },
+   {
+    "actuator": "P203",
+    "leader": "P101"
+   },
+   {
+    "actuator": "P205",
+    "leader": "P101"
+   },
+   {
+    "actuator": "MV302",
+    "leader": "P302"
+   },
+   {
+    "actuator": "MV304",
+    "leader": "P302"
+   },
+   {
+    "actuator": "UV401",
+    "leader": "P401"
+   },
+   {
+    "actuator": "P402",
+    "leader": "P401"
+   },
+   {
+    "actuator": "P501",
+    "leader": "P401"
+   },
+   {
+    "actuator": "MV501",
+    "leader": "P501"
+   },
+   {
+    "actuator": "MV502",
+    "leader": "P501"
+   },
+   {
+    "actuator": "MV503",
+    "leader": "P501"
+   },
+   {
+    "actuator": "MV504",
+    "leader": "P501"
+   }
+  ],
+  "derived": [
+   {
+    "tag": "FIT502",
+    "source": "FIT501",
+    "ratio": 0.7
+   },
+   {
+    "tag": "FIT503",
+    "source": "FIT501",
+    "ratio": 0.4
+   },
+   {
+    "tag": "FIT504",
+    "source": "FIT501",
+    "ratio": 0.18
+   }
+  ],
+  "off_value": 1.0,
+  "on_value": 2.0,
+  "extra_tags": [
+   "AIT201",
+   "AIT202",
+   "AIT203",
+   "DPIT301",
+   "AIT401",
+   "AIT402",
+   "AIT501",
+   "AIT502",
+   "AIT503",
+   "AIT504",
+   "PIT501",
+   "PIT502",
+   "PIT503"
+  ]
+ },
+ "channels": {
+  "AIT201": {
+   "mean_off": 263.88851882998034,
+   "mean_on": 263.88851882998034,
+   "std": 4.180626142357422,
+   "ar": 0.995,
+   "driver": null,
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 251.922607421875,
+   "hi": 271.3406982421875
+  },
+  "AIT202": {
+   "mean_off": 8.38874460066661,
+   "mean_on": 8.38874460066661,
+   "std": 0.027554426048828122,
+   "ar": 0.995,
+   "driver": null,
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 8.265701293945312,
+   "hi": 8.958792686462402
+  },
+  "AIT203": {
+   "mean_off": 352.0296493611146,
+   "mean_on": 352.0296493611146,
+   "std": 6.612971521996093,
+   "ar": 0.995,
+   "driver": null,
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 313.04791259765625,
+   "hi": 545.1679077148438
+  },
+  "DPIT301": {
+   "mean_off": 2.902218076972874,
+   "mean_on": 19.571254792439966,
+   "std": 0.2705304998861084,
+   "ar": 0.9687797126135904,
+   "driver": "P302",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.028811059892177582,
+   "hi": 20.827199935913086
+  },
+  "AIT401": {
+   "mean_off": 120.46662846699638,
+   "mean_on": 120.46662846699638,
+   "std": 0.007103522728515625,
+   "ar": 0.995,
+   "driver": "P401",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 148.8271942138672
+  },
+  "AIT402": {
+   "mean_off": 173.81481814714817,
+   "mean_on": 173.81481814714817,
+   "std": 11.895797287987303,
+   "ar": 0.995,
+   "driver": "P401",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 156.80599975585938,
+   "hi": 234.40139770507812
+  },
+  "AIT501": {
+   "mean_off": 7.429087627073568,
+   "mean_on": 7.8726461445553975,
+   "std": 0.030877839230133056,
+   "ar": 0.995,
+   "driver": "P501",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 7.419764995574951,
+   "hi": 7.9222002029418945
+  },
+  "AIT502": {
+   "mean_off": 177.6518372832101,
+   "mean_on": 161.72595946232775,
+   "std": 12.99305417329903,
+   "ar": 0.995,
+   "driver": "P501",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 143.57859802246094,
+   "hi": 217.8415985107422
+  },
+  "AIT503": {
+   "mean_off": 260.6561114009862,
+   "mean_on": 267.06978154927015,
+   "std": 3.705459357689453,
+   "ar": 0.995,
+   "driver": "P501",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 252.37120056152344,
+   "hi": 280.1524963378906
+  },
+  "AIT504": {
+   "mean_off": 125.41649673323018,
+   "mean_on": 11.575798812653524,
+   "std": 0.8551189491735228,
+   "ar": 0.9869089621749855,
+   "driver": "P501",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 9.987785273551943,
+   "hi": 123.58370208740234
+  },
+  "PIT501": {
+   "mean_off": 17.451908005539554,
+   "mean_on": 253.20829068611738,
+   "std": 2.7316886911855467,
+   "ar": 0.9942974860798198,
+   "driver": "P501",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 9.068187713623047,
+   "hi": 259.8371887207031
+  },
+  "PIT502": {
+   "mean_off": 0.13582792320084044,
+   "mean_on": 1.194123785759626,
+   "std": 0.11874892616136169,
+   "ar": 0.9908508590360022,
+   "driver": "P501",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 0.0,
+   "hi": 1.6819909811019897
+  },
+  "PIT503": {
+   "mean_off": 10.50206280591739,
+   "mean_on": 192.16699800591155,
+   "std": 2.4465976694570313,
+   "ar": 0.995,
+   "driver": "P501",
+   "discrete": false,
+   "values": [],
+   "trans": null,
+   "lo": 3.268393039703369,
+   "hi": 197.9940948486328
+  }
+ },
+ "noise": {
+  "FIT101": 0.0093971245642617,
+  "LIT101": 0.14775685153938525,
+  "FIT201": 0.006805027526390918,
+  "FIT301": 0.008429307798995055,
+  "LIT301": 0.11137250981771896,
+  "FIT401": 0.0004210544664085779,
+  "LIT401": 0.10106883815212431,
+  "FIT501": 0.00035985217980985464,
+  "FIT502": 0.0028994535891809837,
+  "FIT503": 0.00020990202751202286,
+  "FIT504": 0.00016812429319785314,
+  "FIT601": 0.00458065779051064
+ }
+}
